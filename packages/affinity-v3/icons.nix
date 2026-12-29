@@ -4,7 +4,7 @@
   lib,
 }:
 rec {
-  ../../assets/apple-touch-180x180-1.png
+  icon = ../../assets/apple-touch-180x180-1.png;
 
   iconPackage = pkgs.runCommand "affinity-v3-icons" { } ''
     mkdir -p $out/share/icons/hicolor/256x256/apps
